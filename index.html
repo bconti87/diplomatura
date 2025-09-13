@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diplomatura Testing</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fuente y Iconos -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/your_kit_id.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fas fa-vial"></i> Diplomatura Testing</h1>
+    <h2><i class="fas fa-bug"></i> Probando Sonar</h2>
+    <h2><i class="fas fa-code-branch"></i> Enlazado con Git</h2>
+
+    <!-- Formulario -->
+    <form id="loginForm" action="en_construccion.php" method="POST">
+      <div class="form-group">
+        <label for="usuario"><i class="fas fa-user"></i> Usuario</label>
+        <div class="input-icon">
+          <i class="fas fa-user"></i>
+          <input type="text" id="usuario" name="usuario" placeholder="Ingrese su usuario" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="password"><i class="fas fa-lock"></i> Contraseña</label>
+        <div class="input-icon">
+          <i class="fas fa-lock"></i>
+          <input type="password" id="password" name="password" placeholder="Ingrese su contraseña" required>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button type="submit" class="btn login"><i class="fas fa-sign-in-alt"></i> Iniciar Sesión</button>
+        <button type="button" class="btn clear" onclick="limpiarCampos()"><i class="fas fa-eraser"></i> Limpiar</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>¡Bienvenido!</h2>
+      <p>Redirigiendo a la página en construcción...</p>
+    </div>
+  </div>
+
+  <!-- JavaScript externo -->
+  <script src="script.js"></script>
+</body>
+</html>
